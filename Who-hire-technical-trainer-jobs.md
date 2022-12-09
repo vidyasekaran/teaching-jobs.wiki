@@ -36,5 +36,23 @@ Must have knowledge on MS office (Excel/ Word/ PowerPoint)
 Must have knowledge on NetBeans/Eclipse or any other 
 
 
+SRM AXIS INTELLECT (I) PVT LTD
+Technical Trainer
 
-       
+  Hi, We are looking for Technical Trainers in Tamil Nadu at Chennai Location.
+
+Technical skills: C/C++/Java/python/Java Script/Ms Office
+
+Note: Should be skilled in any one from above.
+
+Qualification: BE/ME/MCA/Msc IT
+
+Experience: Minimum 6month
+
+Job Location: Chennai
+
+shift: day (freelancers)
+
+Assistant manager
+
+9790079632  
