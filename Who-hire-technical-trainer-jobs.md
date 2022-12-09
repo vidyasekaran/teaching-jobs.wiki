@@ -56,3 +56,21 @@ shift: day (freelancers)
 Assistant manager
 
 9790079632  
+
+
+Cloud tech Mind Solutions
+Java Full stack developer and trainer
+
+Core Java 8 + Database & SQL + JDBC HTML 5, CSS 3 with bootstrap 4 Javascript, Typescript & Angular 8 Servlets,JSP JPA with Hibernate Spring 5.0 with Hibernate Spring boot with Hibernate, JPA Atleast 3 Projects-Using FSD
+
+Job Type: Part-time
+Part-time hours: 10 per week
+
+Salary: ₹500.00 - ₹1,500.00 per hour
+
+Schedule:
+
+Flexible shift
+Supplemental pay types:
+
+Commission pay
